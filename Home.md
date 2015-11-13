@@ -1,5 +1,7 @@
 Welcome to the glaemscribe wiki!
 
-```ruby
-code and stuff
+```latex
+\test "1" "2"
+\beg toto "1" trodfg
+\end
 ```
